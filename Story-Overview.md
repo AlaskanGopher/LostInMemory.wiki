@@ -10,16 +10,22 @@ You wake up to a grisly man looking over you. All you can hear is "Come on ><, w
 
 
 || - Slowly getting up
+
 || - "Who are you?"
+
 
 ___ - "Oh come on, its your old friend ___" 
 ###### ^ The Woodworker
 
+
 || - "I am sorry, I don't recognize you."
+
 
 ___ - "You must've been hit pretty hard, cause I've known you since you were little."
 
+
 || - Confused
+
 || - "Hmm, where am I?"
 
 ___ - "The whole village was trying to run towards the land of the travelers, but we got left behind when a bolder took out the bridge below."
