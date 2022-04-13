@@ -1,5 +1,5 @@
 ### Beginning of the Game
-###### Main Character = ><
+###### Main Character = ||
 ###### Unknown Names = ___
 In the land of ___, there is the city of ___, full of joyful people. The town began a long time ago when travelers, from a distant land, found how remarkable and magical the land was; surrounded by forest, ocean, desert, and mountain all at the same time.
 
@@ -7,8 +7,8 @@ One day, the worst came to the city. The land began to shake, and the world bega
 
 You wake up to a grisly man looking over you. All you can hear is "Come on ><, wake up".
 
-><  - Slowly getting up
-><  - "Who are you?"
+> ___  - Slowly getting up
+___  - "Who are you?"
 
 ___ - "Oh come on, its your old friend ___" 
 ###### <- The Woodworker
