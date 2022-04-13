@@ -29,8 +29,11 @@ ___ - "You must've been hit pretty hard, cause I've known you since you were lit
 || - "Hmm, where am I?"
 
 ___ - "The whole village was trying to run towards the land of the travelers, but we got left behind when a bolder took out the bridge below."
+
 ___ - Looks around
+
 ___ - "All of the shaking seems to have stopped, so we are safe."
+
 ___ - "Lets head back to the village and see what kind of damage there is."
 
 
