@@ -7,6 +7,8 @@ One day, the worst came to the city. The land began to shake, and the world bega
 
 You wake up to a grisly man looking over you. All you can hear is "Come on ><, wake up".
 
+***
+
 || - Slowly getting up
 || - "Who are you?"
 
@@ -25,4 +27,5 @@ ___ - Looks around
 ___ - "All of the shaking seems to have stopped, so we are safe."
 ___ - "Lets head back to the village and see what kind of damage there is."
 
+***
 You head back toward the village... [LDA Stops me smh]
