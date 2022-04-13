@@ -11,7 +11,7 @@ You wake up to a grisly man looking over you. All you can hear is "Come on ><, w
 || - "Who are you?"
 
 ___ - "Oh come on, its your old friend ___" 
-###### <- The Woodworker
+###### ^ The Woodworker
 
 || - "I am sorry, I don't recognize you."
 
