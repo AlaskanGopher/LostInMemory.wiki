@@ -5,7 +5,7 @@ In the land of ___, there is the city of ___, full of joyful people. The town be
 
 One day, the worst came to the city. The land began to shake, and the world began to shift. An unknown darkness befell the city, buildings collapse, and the townsfolk ran from the now smoldering mountain. Many people managed to escape through the southern passage that lead the travelers long ago, but not everyone.
 
-You wake up to a grisly man looking over you. All you can hear is "Come on ><, wake up".
+You wake up to a grisly man looking over you. All you can hear is "Come on ||, wake up".
 
 
 
