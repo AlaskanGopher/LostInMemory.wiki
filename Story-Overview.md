@@ -69,9 +69,9 @@ A group of Jelly drop down into the town. Standing in the way of you and **_WOOD
 
 **_WOODWORKER_** - "This will have to do for now."
 
-You enter a fight with a slime. _This will practically be a tutorial for basic combat.
+You enter a fight with a Jelly. This will practically be a tutorial for basic combat.
 
-**_WOODWORKER_** - "Don't tell your mother I let you do that."
+**_WOODWORKER_** - "Don't tell Joe mother I let you do that."
 
 **_WOODWORKER_** - Looks in shock
 
