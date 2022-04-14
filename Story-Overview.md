@@ -1,7 +1,7 @@
 ### Beginning of the Game
 ###### Main Character = **JOE**
 ###### Temp Names = **_BOLDITALICCAPS_**
-In the land of **_ARCIA_**, there is the city of ___, full of joyful people. The town began a long time ago when travelers, from a distant land, found how remarkable and magical the land was; surrounded by forest, ocean, desert, and mountain all at the same time.
+In the land of **_ARCIA_**, there is the city of ___, full of joyful people. The town began a long time ago when travelers from a distant land found how remarkable and magical the land was; surrounded by forest, ocean, desert, and mountain all at the same time.
 
 One day, the worst came to the city. The land began to shake, and the world began to shift. An unknown darkness befell the city, buildings collapse, and the townsfolk ran from the now smoldering mountain. Many people managed to escape through the southern passage that lead the travelers long ago, but not everyone.
 
