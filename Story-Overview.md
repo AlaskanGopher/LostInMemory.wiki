@@ -46,7 +46,9 @@ When you enter the village, not a single building remains, rocks and rubble cove
 
 
 **_WOODWORKER_** - "This is not good..."
+
 **_WOODWORKER_** - "Hopefully, none of the townsfolk expect to be able to come back any time soon."
+
 **_WOODWORKER_** - "**AH WHAT IS THAT**"
 
 
@@ -69,7 +71,7 @@ A group of Jelly drop down into the town. Standing in the way of you and **_WOOD
 
 **_WOODWORKER_** - "This will have to do for now."
 
-You enter a fight with a slime. _This will practically be a tutorial for basic combat._
+You enter a fight with a slime. _This will practically be a tutorial for basic combat.
 
 **_WOODWORKER_** - "Don't tell your mother I let you do that."
 
