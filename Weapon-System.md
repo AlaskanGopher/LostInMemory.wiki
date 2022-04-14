@@ -34,6 +34,6 @@
 
 *** 
 
-## Magic, Summoner, etc.
+## Magic, Summoner, etc:
 
-### Undetermined if they will be added or how they would function, Kirite had a unique idea for Magic.
+Undetermined if they will be added or how they would function, Kirite had a unique idea for Magic.
