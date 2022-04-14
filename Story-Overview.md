@@ -47,11 +47,11 @@ When you enter the village, not a single building remains, rocks and rubble cove
 
 **_WOODWORKER_** - "Hopefully, none of the townsfolk expect to be able to come back any time soon."
 
-**_WOODWORKER_** - "**AH WHAT IS THAT**"
+**_WOODWORKER_** - "**AH! WHAT IS THAT?**"
 
 
 
-A group of Jelly drop down into the town. Standing in the way of you and **_WOODWORKER_**.
+A group of monsters (Jelly) drop down into the town. Standing in the way of you and **_WOODWORKER_**.
 
 
 
@@ -76,3 +76,23 @@ You enter a fight with a Jelly. This will practically be a tutorial for basic co
 **_WOODWORKER_** - Looks in shock
 
 **_WOODWORKER_** - "Do tell me you remember your mother... right?"
+
+**JOE** - "..."
+
+**_WOODWORKER_** - "I know you will remember eventually. I will have to fix the bridge for now."
+
+**_WOODWORKER_** - "Also, you seemed to be pretty good at fighting those monsters."
+
+**_WOODWORKER_** - "Why don't you look around for where those monsters came from. I have never seen them before which isn't good."
+
+**_WOODWORKER_** - "Hopefully by then I can have the bridge fixed."
+
+You proceed to look around the town, there is a path Northwest, Southwest, and Northeast.
+
+* Northwest leads to another bridge that has broken, but there is also a large boulder in the middle of where is broke. Bombs may be required.
+* Southwest leads to a sandstorm, but if you walk into it you get lost and teleported to the entrance again.
+* Northeast leads to a meadow, which has three paths also
+* * West leads to a rocky area, where there is a cave entrance located (EARTH TEMPLE)
+* * North leads to a blocked off path (UNDETERMINED)
+* * East leads to the forest, but there is a log in the way that cannot be passed.
+
