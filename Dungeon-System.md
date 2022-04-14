@@ -43,5 +43,6 @@ Each Dungeon will have a table of Bosses that will spawn at the end, here are a 
 > * Giant Jelly: Giant Jelly that will split each time you hit it, and continue to split until a limit has reached. (I.E. Giant Jelly=64, Mega Jelly=32 .. Small Jelly = 1, Dead)
 > * Minotaur: Minotaur will charge the player, slow rate of attack, fast movement speed. Every quarter health, will charge player into previous room, where the fight continues there.
 > * Rock: Yeah thats it.. a rock.. but its tanky!
+
 Also potentially add rare but funny ones
 > * Rock Lobster: It wasn't a rock. It was a rock lobster.
