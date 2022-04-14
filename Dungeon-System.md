@@ -30,6 +30,7 @@ Each Dungeon will consist of a set number of floors for its first playthrough, s
 Each Dungeon will have Enemies that reflect there "Type", some examples:
 * Earth <- Rock Candy, Living Rock, Boulder, ..
 * Fire <- Lavacake, Molten Jelly, Fire Serpent, ..
+
 Some dungeons will have Enemies that are in multiple dungeons.
 * Earth <- Turtle, ..
 * Water <- Turtle, ..
