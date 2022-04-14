@@ -2,6 +2,7 @@
 The Dungeons in LostInMemory will either function in two of different ways:
 * Each room is procedurally generated, then procedurally connected to other rooms
 * Each room is a prefab, which is procedurally connected to eachother
+
 _No matter which option we choose, the first layout of each dungeon will be a prefab, so every player has the same first run_
 
 Each Dungeon will have multiple floors, where the last room on the final floor will be a boss fight. Each floor has a requirement to move onto the next (I.E. Find a Key, Kill all the enemies, Kill "X" Enemy, etc.)
