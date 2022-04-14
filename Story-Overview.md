@@ -92,7 +92,7 @@ You proceed to look around the town, there is a path Northwest, Southwest, and N
 * Northwest leads to another bridge that has broken, but there is also a large boulder in the middle of where is broke. Bombs may be required.
 * Southwest leads to a sandstorm, but if you walk into it you get lost and teleported to the entrance again.
 * Northeast leads to a meadow, which has three paths also
-** West leads to a rocky area, where there is a cave entrance located (EARTH TEMPLE)
-** North leads to a blocked off path (UNDETERMINED)
-** East leads to the forest, but there is a log in the way that cannot be passed.
+* * West leads to a rocky area, where there is a cave entrance located (EARTH TEMPLE)
+* * North leads to a blocked off path (UNDETERMINED)
+* * East leads to the forest, but there is a log in the way that cannot be passed.
 
