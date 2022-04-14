@@ -15,8 +15,6 @@ You wake up to a grisly man looking over you. All you can hear is "Come on **JOE
 
 
 **_WOODWORKER_** - "Oh come on, its your old friend **_WOODWORKER_**" 
-###### ^ The Woodworker
-
 
 **JOE** - "I am sorry, I don't recognize you."
 
